@@ -5,6 +5,10 @@ sürümler [Semantic Versioning](https://semver.org/lang/tr/) kuralını izler.
 
 ## [Unreleased]
 
+### Değişti
+- Yeni MehburMC logosu: girişteki büyük logo, menü ve sekme simgeleri ile bağlantı paylaşılınca çıkan
+  önizleme görseli yenilendi.
+
 ### Eklendi
 - İndirme penceresine Android seçeneği eklendi: .exe ve .deb'in yanında artık .apk de indirilebiliyor
   (GitHub'daki en yeni `-arm64.apk` dosyası). Android telefondan girenlere .apk önerilir; iPhone/iPad

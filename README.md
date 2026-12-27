@@ -64,13 +64,14 @@ Belirli bir dille açmak için adrese `?lang=en` veya `?lang=tr` eklenebilir.
 
 ## Görselleri yeniden üretmek
 
-Logo veya ekran görüntüleri değişirse (Python, Pillow ve NumPy gerekir):
+Logo veya ekran görüntüleri değişirse (Python ve Pillow gerekir):
 
 ```bash
-python scripts/build-assets.py kaynak-gorseller/logo-original.jpg ../mehbur-launcher .
+python scripts/build-assets.py kaynak-gorseller/logo-mmc.png ../mehbur-launcher .
 ```
 
 İkinci parametre launcher projesinin klasörüdür; ekran görüntüleri ve uygulama ikonu oradan alınır.
+Yalnız logo değiştiyse sona `--yalniz-logo` ekle. `logo-original.jpg` eski logodur, arşiv olarak durur.
 
 ## Lisans
 
