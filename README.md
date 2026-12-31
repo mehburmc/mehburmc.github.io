@@ -1,8 +1,8 @@
 # MehburMC Launcher: Web Sitesi
 
 [MehburMC Launcher](https://github.com/Mehbur07/MehburMC-Launcher)'ın tanıtım ve indirme sitesi.
-Launcher; Windows ve Linux için hafif, reklamsız ve telemetrisiz bir Minecraft Java Edition
-launcher'ıdır.
+Launcher; Windows, Linux ve Android için hafif, reklamsız ve telemetrisiz bir Minecraft Java
+Edition launcher'ıdır.
 
 **Canlı site:** https://mehburmc.github.io
 
@@ -11,8 +11,9 @@ launcher'ıdır.
 
 ## Sitede neler var
 
-- **İndir** butonu: Windows (`.exe`) veya Linux (`.deb`) seçimi, her zaman en son sürüm
-- Ekran görüntüleri, özellikler, hakkında ve SSS bölümleri
+- **İndir** butonu: Windows (`.exe`), Linux (`.deb`) veya Android (`.apk`, deneme) seçimi, her
+  zaman en son sürüm; GitHub'da macOS (`.dmg`) sürümü çıkınca o seçenek de kendiliğinden görünür
+- Ekran görüntüleri, özellikler, MehburMC Kütüphanesi kartı, hakkında ve SSS bölümleri
 - **Kaynak kod:** GitHub reposuna yönlendirme ve kaynak kodu zip olarak indirme
 - Türkçe / İngilizce dil desteği
 - Minecraft havasında bir 404 sayfası

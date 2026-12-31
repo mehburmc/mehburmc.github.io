@@ -20,6 +20,8 @@
   function setMenu(open) {
     if (!header || !toggle) return;
     header.classList.toggle("is-open", open);
+    // Arkadaki sayfa kararır ve kaymaz (CSS yalnızca dar ekranda uygular)
+    document.documentElement.classList.toggle("menu-open", open);
     toggle.setAttribute("aria-expanded", String(open));
     toggle.setAttribute("aria-label", open ? toggle.dataset.labelClose : toggle.dataset.labelOpen);
   }
@@ -32,6 +34,11 @@
     // Menüdeki bir bağlantıya tıklanınca menü kapanır
     menu.addEventListener("click", (event) => {
       if (event.target.closest("a")) setMenu(false);
+    });
+
+    // Menünün dışına (karartılmış alana) dokununca menü kapanır
+    document.addEventListener("click", (event) => {
+      if (header.classList.contains("is-open") && !header.contains(event.target)) setMenu(false);
     });
 
     // Esc tuşu menüyü kapatır ve odağı butona geri verir
@@ -50,6 +57,19 @@
     // Dil değişince butonun ekran okuyucu etiketi (Menüyü aç/kapat) yeni dilde yenilenir
     document.addEventListener("mmc:lang", () => setMenu(header.classList.contains("is-open")));
   }
+
+  // --- Bir SSS sorusuna giden bağlantı o soruyu açık getirir ---------------------
+  // (ör. indirme penceresindeki "Windows uyarı verirse ne yapmalıyım?" → #faq-smartscreen)
+  function openDetailsFor(hash) {
+    if (!hash || hash.length < 2) return;
+    const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+    if (target && target.tagName === "DETAILS") target.open = true;
+  }
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) openDetailsFor(link.getAttribute("href"));
+  });
+  openDetailsFor(window.location.hash); // adres doğrudan soruyla açılırsa
 
   // --- Kaydırınca menü arka planı -------------------------------------------
   function updateScrolled() {
@@ -147,6 +167,8 @@
     const noteEl = dlDialog.querySelector("[data-dl-platform-note]");
     const cmdEl = dlDialog.querySelector("[data-dl-cmd]");
     const copyBtn = dlDialog.querySelector("[data-copy]");
+    const copyStatus = dlDialog.querySelector("[data-copy-status]");
+    let copyTimer = 0;
     const options = {
       windows: dlDialog.querySelector('[data-os="windows"]'),
       linux: dlDialog.querySelector('[data-os="linux"]'),
@@ -348,17 +370,22 @@
       const selection = window.getSelection();
       selection.removeAllRanges();
       selection.addRange(range);
+      let copied = true;
       try {
         await navigator.clipboard.writeText(cmdEl.textContent);
       } catch (e) {
-        return; // pano kullanılamıyor: komut seçili kalır
+        copied = false; // pano kullanılamıyor: komut seçili kalır, ziyaretçiye söylenir
       }
-      copyBtn.textContent = t("dl.copied");
-      copyBtn.classList.add("is-done");
-      setTimeout(() => {
+      // Sonuç düğmede görünür, ekran okuyucuya da gizli bir alandan okunur
+      copyBtn.textContent = t(copied ? "dl.copied" : "dl.selected");
+      copyBtn.classList.toggle("is-done", copied);
+      if (copyStatus) copyStatus.textContent = t(copied ? "dl.copied" : "dl.selectedHint");
+      clearTimeout(copyTimer);
+      copyTimer = setTimeout(() => {
         copyBtn.textContent = t("dl.copy");
         copyBtn.classList.remove("is-done");
-      }, 2000);
+        if (copyStatus) copyStatus.textContent = "";
+      }, copied ? 2000 : 4000);
     });
   }
 

@@ -18,6 +18,16 @@ sürümler [Semantic Versioning](https://semver.org/lang/tr/) kuralını izler.
   bir `-macos` sürümünde `.dmg` varken görünür ve Mac'ten girenlere önerilir; ilk açılıştaki macOS
   uyarısının nasıl geçileceğini anlatır. Mac sürümü henüz yoksa Mac'ten girenler "hazırlanıyor" notu görür.
 - Özelliklerin altına MehburMC Kütüphane sitesine (mehburmclibrary.github.io) giden bir kart eklendi.
+- Sistem Gereksinimleri'ne Android kartı eklendi; sayfa açıklamaları, alt bilgi ve teknik bilgiler artık
+  Android'i de sayıyor. Alt bilgiye MehburMC Kütüphanesi bağlantısı eklendi.
+
+### Düzeltildi
+- Fotoğraf büyütme penceresinin ok ve kapatma düğmeleri tablet ve laptop ekranlarında artık taşmıyor.
+- Telefon menüsü açıkken arkadaki sayfa kararıyor ve kaymıyor; menü dışına dokununca menü kapanıyor.
+- İndirme penceresindeki "Windows uyarı verirse ne yapmalıyım?" bağlantısı ilgili soruyu açık getiriyor.
+- Telefonda küçük kalan düğmeler (TR/EN, Kopyala, logo, alt bilgi bağlantıları) parmakla rahat
+  basılacak boyuta büyütüldü; indirme butonlarının yazısı kısaldı ve tek satıra sığıyor.
+- Ana (dolu) buton yalnızca İndir'de kaldı; Kopyala pano izni yoksa "Seçildi" diyerek ne yapılacağını söylüyor.
 
 ## [1.0.0] - 2026-11-16
 

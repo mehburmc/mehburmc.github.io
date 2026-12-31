@@ -1,7 +1,7 @@
 {
   "name": "MehburMC Launcher",
   "short_name": "MehburMC",
-  "description": "Windows ve Linux için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı.",
+  "description": "Windows, Linux ve Android için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı.",
   "lang": "tr",
   "start_url": "/",
   "display": "browser",

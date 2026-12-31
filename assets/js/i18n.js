@@ -33,6 +33,8 @@
       "dl.mac": "macOS sürümü hazırlanıyor. Şimdilik launcher Windows, Linux ve Android'de çalışır.",
       "dl.copy": "Kopyala",
       "dl.copied": "Kopyalandı!",
+      "dl.selected": "Seçildi",
+      "dl.selectedHint": "Komut seçildi. Kopyalamak için Ctrl+C'ye bas (telefonda seçili yazıya uzun dokun).",
       // 404 sayfasının rastgele espri mesajları (404.js her açılışta birini seçer)
       "nf.j1": "Sayfa lavlara düştü. Envanter de gitti.",
       "nf.j2": "Render mesafen bu sayfaya yetmiyor.",
@@ -47,7 +49,7 @@
       // Sayfa bilgileri
       "meta.title": "MehburMC Launcher: A Lightweight, Ad-Free Minecraft Launcher",
       "meta.desc":
-        "A lightweight, ad-free and telemetry-free Minecraft Java Edition launcher for Windows and Linux. Manage your mods, skins and friends in one place.",
+        "A lightweight, ad-free and telemetry-free Minecraft Java Edition launcher for Windows, Linux and Android. Manage your mods, skins and friends in one place.",
 
       // Menü
       skip: "Skip to content",
@@ -119,13 +121,13 @@
       "dl.title": "Download MehburMC Launcher",
       "dl.yours": "Your system",
       "dl.winMeta": "Windows 10 / 11 · 64-bit",
-      "dl.winBtn": "Download for Windows (.exe)",
-      "dl.linuxBtn": "Download for Linux (.deb)",
+      "dl.winBtn": 'Download <span class="sr-only">for Windows </span>(.exe)',
+      "dl.linuxBtn": 'Download <span class="sr-only">for Linux </span>(.deb)',
       "dl.androidMeta": "Android 7.0+ · arm64 · <code>.apk</code> · beta",
-      "dl.androidBtn": "Download for Android (.apk)",
+      "dl.androidBtn": 'Download <span class="sr-only">for Android </span>(.apk)',
       "dl.androidHint": "Minecraft Java Edition runs on the phone. Open the APK on your phone to install it; allow \"unknown sources\" if asked.",
       "dl.macMeta": "macOS 11+ · Apple Silicon and Intel · <code>.dmg</code> · preview",
-      "dl.macBtn": "Download for macOS (.dmg)",
+      "dl.macBtn": 'Download <span class="sr-only">for macOS </span>(.dmg)',
       "dl.macHint": "Drag the app into the Applications folder. If macOS warns on first launch: System Settings → Privacy & Security → <strong>Open Anyway</strong> (macOS 14 and earlier: Control-click → Open).",
       "dl.cmdHint": "To install, open a terminal in the folder with the file and run:",
       "dl.cmdPlaceholder": "sudo apt install ./MehburMC-Launcher_&lt;version&gt;_amd64.deb",
@@ -139,6 +141,8 @@
       "dl.mac": "The macOS version is on its way. For now the launcher runs on Windows, Linux and Android.",
       "dl.copy": "Copy",
       "dl.copied": "Copied!",
+      "dl.selected": "Selected",
+      "dl.selectedHint": "Command selected. Press Ctrl+C to copy it (on a phone, long-press the selected text).",
 
       // Hakkında
       "about.title": "About",
@@ -153,6 +157,7 @@
       "spec.core": "Core",
       "spec.ui": "Interface",
       "spec.license": "License",
+      "spec.platforms": "Windows, Linux, Android (beta)",
       "req.title": "System Requirements",
       "req.win.os": "Windows 10 or 11 (64-bit)",
       "req.win.webview": "WebView2 (built into Windows 11)",
@@ -160,6 +165,9 @@
       "req.linux.deb": "<code>.deb</code> package; required packages are installed during setup",
       "req.java": "No Java needed, the launcher installs it",
       "req.net": "An internet connection to download game files",
+      "req.android.os": "Android 7.0 or later (arm64, 64-bit)",
+      "req.android.apk": "<code>.apk</code> file; allow \"unknown sources\" if asked",
+      "req.android.beta": "Beta version: some things may still have issues",
 
       // SSS
       "faq.title": "Frequently Asked Questions",
@@ -202,7 +210,8 @@
       "cta.p": "Install it, pick your favorite version and play.",
 
       // Alt bilgi
-      "footer.desc": "A lightweight, ad-free and telemetry-free Minecraft Java Edition launcher for Windows and Linux.",
+      "footer.desc": "A lightweight, ad-free and telemetry-free Minecraft Java Edition launcher for Windows, Linux and Android.",
+      "footer.library": "MehburMC Library",
       "footer.links": "Links",
       "footer.releases": "All Releases",
       "footer.bug": "Report a Bug",
