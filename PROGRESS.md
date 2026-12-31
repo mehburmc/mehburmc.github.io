@@ -1,5 +1,24 @@
 # İlerleme Kaydı
 
+### [2026-12-31 - Mehbur07]
+- **Yapılanlar & Kararlar:**
+  - `fix/ui-polish`: UI/UX incelemesindeki 12 bulgu düzeltildi (lightbox taşması, telefon menüsü
+    karartma/kilit/dışarı dokununca kapanma, SmartScreen bağlantısı SSS sorusunu açıyor, 44 px dokunma
+    alanları, dolu buton yalnız İndir'de, Kopyala izin yoksa "Seçildi", `aside` → `div`)
+  - Android her yere eklendi: meta/og/twitter/JSON-LD açıklamaları, alt bilgi, teknik bilgiler,
+    yeni Android gereksinim kartı, `site.webmanifest`, README; alt bilgiye Kütüphane bağlantısı
+  - Reddedilen öneriler: hero görselinden lazy-load'u kaldırmak (Faz 6 performans kararı), macOS'u
+    etiketlere eklemek (`.dmg` yayınlanınca), "bilgisayarda aç" paylaş butonu (yeni özellik)
+  - Yerelde playwright + axe ile kontrol edildi: 0 axe uyarısı, 320–1920 px taşma yok, konsol hatası yok
+- **Son Commit:** 332d5bb Merge pull request #13 from mehburmc/feature/new-logo
+- **Aktif Branch:** main
+- **Sıradaki İlk İş (Next Action):** Canlı sitede telefon menüsünü ve indirme penceresini bir kez
+  elle denemek; macOS `.dmg` yayınlanınca etiketlere macOS eklemek
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:**
+  - GitHub "About" açıklaması hâlâ "(Windows / Linux)" diyor; istenirse Android eklenebilir
+  - Launcher README PR'ı (Mehbur07/MehburMC-Launcher#4) kullanıcının merge'ünü bekliyor
+  - `sitemap.xml` içindeki `lastmod` elle güncelleniyor
+
 ### [2026-11-16 - Mehbur07]
 - **Yapılanlar & Kararlar:**
   - `feature/android-chip`: girişteki platform etiketi "Windows · Linux" → "Windows · Linux · Android"

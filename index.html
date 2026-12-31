@@ -7,7 +7,7 @@
     <meta
       name="description"
       data-i18n-attr="content:meta.desc"
-      content="Windows ve Linux için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı. Modları, skinleri ve arkadaşlarını tek yerden yönet."
+      content="Windows, Linux ve Android için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı. Modları, skinleri ve arkadaşlarını tek yerden yönet."
     />
     <meta name="theme-color" content="#05070a" />
     <meta name="color-scheme" content="dark" />
@@ -21,7 +21,7 @@
     <meta property="og:title" content="MehburMC Launcher: Hafif ve Reklamsız Minecraft Launcher'ı" />
     <meta
       property="og:description"
-      content="Windows ve Linux için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı. Modları, skinleri ve arkadaşlarını tek yerden yönet."
+      content="Windows, Linux ve Android için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı. Modları, skinleri ve arkadaşlarını tek yerden yönet."
     />
     <meta property="og:image" content="https://mehburmc.github.io/assets/img/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -31,7 +31,7 @@
     <meta property="og:locale:alternate" content="en_US" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="MehburMC Launcher: Hafif ve Reklamsız Minecraft Launcher'ı" />
-    <meta name="twitter:description" content="Windows ve Linux için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı." />
+    <meta name="twitter:description" content="Windows, Linux ve Android için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı." />
     <meta name="twitter:image" content="https://mehburmc.github.io/assets/img/og-image.jpg" />
 
     <link rel="icon" href="favicon.ico" sizes="48x48" />
@@ -45,9 +45,9 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "MehburMC Launcher",
-        "description": "Windows ve Linux için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı.",
+        "description": "Windows, Linux ve Android için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı.",
         "applicationCategory": "GameApplication",
-        "operatingSystem": "Windows 10, Windows 11, Ubuntu 26.04",
+        "operatingSystem": "Windows 10, Windows 11, Ubuntu 26.04, Android 7.0+",
         "url": "https://mehburmc.github.io/",
         "downloadUrl": "https://github.com/Mehbur07/MehburMC-Launcher/releases/latest",
         "image": "https://mehburmc.github.io/assets/img/og-image.jpg",
@@ -148,6 +148,8 @@
         </div>
       </nav>
     </header>
+    <!-- Telefon menüsü açıkken arkadaki karartma (dokununca menü kapanır) -->
+    <div class="nav-backdrop" aria-hidden="true"></div>
 
     <main id="main">
       <!-- ===== Giriş ===== -->
@@ -265,18 +267,18 @@
         </div>
       </section>
 
-      <!-- ===== MehburMC Kütüphane sitesi ===== -->
+      <!-- ===== MehburMC Kütüphanesi sitesi ===== -->
       <section class="section" id="library" aria-labelledby="library-title">
         <div class="container">
-          <div class="card source-panel library-panel">
+          <div class="card source-panel">
             <div class="source-text">
-              <h2 class="section-title" id="library-title" data-i18n="library.title">MehburMC Kütüphane</h2>
+              <h2 class="section-title" id="library-title" data-i18n="library.title">MehburMC Kütüphanesi</h2>
               <p data-i18n="library.p">
                 Topluluğun paylaştığı modlar, modpack'ler, resource pack'ler ve shader'lar artık web'de de.
                 Giriş yapmadan ara, filtrele ve indir; hesabınla kendi içeriğini yükle.
               </p>
               <div class="source-actions">
-                <a class="btn btn-primary" href="https://mehburmclibrary.github.io/" rel="noopener">
+                <a class="btn btn-ghost" href="https://mehburmclibrary.github.io/" rel="noopener">
                   <svg class="icon" aria-hidden="true"><use href="#i-box" /></svg>
                   <span data-i18n="library.go">Kütüphaneye Git</span>
                 </a>
@@ -377,7 +379,7 @@
             </p>
             <a class="btn btn-ghost dl-btn" href="https://github.com/Mehbur07/MehburMC-Launcher/releases/latest" data-dl-link>
               <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
-              <span data-i18n="dl.winBtn"><span lang="en">Windows</span> için İndir <span lang="en">(.exe)</span></span>
+              <span data-i18n="dl.winBtn"><span class="sr-only"><span lang="en">Windows</span> için </span>İndir <span lang="en">(.exe)</span></span>
             </a>
           </article>
 
@@ -396,7 +398,7 @@
             </p>
             <a class="btn btn-ghost dl-btn" href="https://github.com/Mehbur07/MehburMC-Launcher/releases" data-dl-link>
               <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
-              <span data-i18n="dl.linuxBtn"><span lang="en">Linux</span> için İndir <span lang="en">(.deb)</span></span>
+              <span data-i18n="dl.linuxBtn"><span class="sr-only"><span lang="en">Linux</span> için </span>İndir <span lang="en">(.deb)</span></span>
             </a>
             <div class="dl-cmd">
               <p data-i18n="dl.cmdHint">Kurulum: dosyanın olduğu klasörde terminal açıp şunu çalıştır:</p>
@@ -404,6 +406,7 @@
                 <code data-dl-cmd data-i18n="dl.cmdPlaceholder">sudo apt install ./MehburMC-Launcher_&lt;sürüm&gt;_amd64.deb</code>
                 <button class="copy-btn" type="button" data-copy data-i18n="dl.copy">Kopyala</button>
               </div>
+              <span class="sr-only" data-copy-status aria-live="polite"></span>
             </div>
           </article>
 
@@ -422,7 +425,7 @@
             </p>
             <a class="btn btn-ghost dl-btn" href="https://github.com/Mehbur07/MehburMC-Launcher/releases" data-dl-link>
               <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
-              <span data-i18n="dl.androidBtn"><span lang="en">Android</span> için İndir <span lang="en">(.apk)</span></span>
+              <span data-i18n="dl.androidBtn"><span class="sr-only"><span lang="en">Android</span> için </span>İndir <span lang="en">(.apk)</span></span>
             </a>
             <p class="dl-hint" data-i18n="dl.androidHint">Minecraft Java Edition telefonda çalışır. APK'yı telefonda açıp kur; "bilinmeyen kaynaklar" izni istenirse ver.</p>
           </article>
@@ -443,7 +446,7 @@
             </p>
             <a class="btn btn-ghost dl-btn" href="https://github.com/Mehbur07/MehburMC-Launcher/releases" data-dl-link>
               <svg class="icon" aria-hidden="true"><use href="#i-download" /></svg>
-              <span data-i18n="dl.macBtn"><span lang="en">macOS</span> için İndir <span lang="en">(.dmg)</span></span>
+              <span data-i18n="dl.macBtn"><span class="sr-only"><span lang="en">macOS</span> için </span>İndir <span lang="en">(.dmg)</span></span>
             </a>
             <p class="dl-hint" data-i18n="dl.macHint">Uygulamayı Applications klasörüne sürükle. İlk açılışta macOS uyarırsa: Sistem Ayarları → Gizlilik ve Güvenlik → <strong>Yine de Aç</strong> (macOS 14 ve öncesinde: Control tuşuyla tıkla → Aç).</p>
           </article>
@@ -452,7 +455,7 @@
         <p class="modal-foot">
           <a class="text-link" href="https://github.com/Mehbur07/MehburMC-Launcher/releases" rel="noopener" data-i18n="dl.allReleases">Tüm sürümler ve sürüm notları</a>
           <span aria-hidden="true">·</span>
-          <a class="text-link" href="#faq" data-i18n="dl.smartscreen">Windows uyarı verirse ne yapmalıyım?</a>
+          <a class="text-link" href="#faq-smartscreen" data-i18n="dl.smartscreen">Windows uyarı verirse ne yapmalıyım?</a>
         </p>
       </dialog>
 
@@ -478,16 +481,16 @@
               </p>
             </div>
 
-            <aside class="card spec-card" aria-labelledby="spec-title">
+            <div class="card spec-card">
               <h3 id="spec-title" data-i18n="spec.title">Teknik Bilgiler</h3>
               <dl class="spec-list">
-                <div><dt>Platform</dt><dd>Windows, Linux</dd></div>
+                <div><dt>Platform</dt><dd data-i18n="spec.platforms">Windows, Linux, Android (deneme)</dd></div>
                 <div><dt data-i18n="spec.game">Oyun</dt><dd>Minecraft Java Edition</dd></div>
                 <div><dt data-i18n="spec.core">Çekirdek</dt><dd>Rust</dd></div>
                 <div><dt data-i18n="spec.ui">Arayüz</dt><dd>Tauri 2 · React · TypeScript</dd></div>
                 <div><dt data-i18n="spec.license">Lisans</dt><dd>GPL-3.0</dd></div>
               </dl>
-            </aside>
+            </div>
           </div>
 
           <h3 class="sub-title" id="requirements" data-i18n="req.title">Sistem Gereksinimleri</h3>
@@ -516,6 +519,19 @@
                 <li data-i18n="req.net">Oyun dosyalarını indirmek için internet</li>
               </ul>
             </div>
+            <!-- Android: bilgiler launcher'ın Android sürüm notlarından (deneme sürümü) -->
+            <div class="card req-card">
+              <div class="req-head">
+                <span class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg></span>
+                <h4 lang="en">Android</h4>
+              </div>
+              <ul class="check-list">
+                <li data-i18n="req.android.os">Android 7.0 veya üstü (arm64, 64 bit)</li>
+                <li data-i18n="req.android.apk"><code>.apk</code> dosyası; "bilinmeyen kaynaklar" izni istenirse verilir</li>
+                <li data-i18n="req.android.beta">Deneme sürümü: bazı şeyler henüz sorun çıkarabilir</li>
+                <li data-i18n="req.net">Oyun dosyalarını indirmek için internet</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
@@ -533,7 +549,7 @@
                 <p data-i18n="faq.a1">Evet, tamamen ücretsiz. Reklam ve ücretli özellik yok.</p>
               </div>
             </details>
-            <details class="faq">
+            <details class="faq" id="faq-smartscreen">
               <summary data-i18n="faq.q2">Windows "bilgisayarınız korundu" uyarısı veriyor. Güvenli mi?</summary>
               <div class="faq-body">
                 <p data-i18n="faq.a2">
@@ -598,7 +614,7 @@
                 <li>Vite</li>
               </ul>
               <div class="source-actions">
-                <a class="btn btn-primary" href="https://github.com/Mehbur07/MehburMC-Launcher" rel="noopener">
+                <a class="btn btn-ghost" href="https://github.com/Mehbur07/MehburMC-Launcher" rel="noopener">
                   <svg class="icon" aria-hidden="true"><use href="#i-github" /></svg>
                   <span data-i18n="source.view"><span lang="en">GitHub</span>'da Gör</span>
                 </a>
@@ -643,7 +659,7 @@
             <img src="assets/img/icon-64.webp" alt="" width="38" height="38" loading="lazy" />
             <span class="brand-name">Mehbur<span>MC</span></span>
           </a>
-          <p data-i18n="footer.desc">Windows ve Linux için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı.</p>
+          <p data-i18n="footer.desc">Windows, Linux ve Android için hafif, reklamsız ve telemetrisiz Minecraft Java Edition launcher'ı.</p>
         </div>
 
         <nav aria-labelledby="footer-links-title">
@@ -652,6 +668,7 @@
             <li><a href="https://github.com/Mehbur07/MehburMC-Launcher" rel="noopener">GitHub</a></li>
             <li><a href="https://github.com/Mehbur07/MehburMC-Launcher/releases" rel="noopener" data-i18n="footer.releases">Tüm Sürümler</a></li>
             <li><a href="https://github.com/Mehbur07/MehburMC-Launcher/issues" rel="noopener" data-i18n="footer.bug">Hata Bildir</a></li>
+            <li><a href="https://mehburmclibrary.github.io/" rel="noopener" data-i18n="footer.library">MehburMC Kütüphanesi</a></li>
             <li><a href="https://github.com/Mehbur07/MehburMC-Launcher/blob/main/LICENSE" rel="noopener" data-i18n="footer.license">Lisans (GPL-3.0)</a></li>
           </ul>
         </nav>
